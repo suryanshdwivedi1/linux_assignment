@@ -1,0 +1,14 @@
+suryansh
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.6G  2.4M  1.6G   1% /run
+/dev/nvme0n1p6   87G   31G   52G  38% /
+tmpfs           7.7G   13M  7.7G   1% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+efivarfs        268K  158K  106K  60% /sys/firmware/efi/efivars
+/dev/nvme0n1p1  256M   53M  204M  21% /boot/efi
+/dev/nvme0n1p4   60G  930M   59G   2% /media/suryansh/Drive
+tmpfs           1.6G  152K  1.6G   1% /run/user/1000
+Linux Suryansh-PC 6.17.0-19-generic #19~24.04.2-Ubuntu SMP PREEMPT_DYNAMIC Fri Mar  6 23:08:46 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       4.6Gi       8.5Gi       1.7Gi       4.0Gi        10Gi
+Swap:          4.0Gi          0B       4.0Gi
